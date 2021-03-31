@@ -1,0 +1,13 @@
+[[https://media.moddb.com/cache/images/groups/1/5/4198/thumb_620x2000/index7.1.jpeg][]]
+Welcome aboard, pilot!
+
+Here we are trying to recreate that astonishing experience, which *MADia Entertainment* generously gifted us over 20 years ago.
+
+* Long-term goals
+** Be able to convert all relevant game data and resources to our formats
+** Implement all tools needed for further development (Game set editor, map editor)
+** Reimplement all mechanics as close to the original as possible
+
+
+So, without further to do... Alpha 1, cleared to take off!
+
