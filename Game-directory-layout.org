@@ -10,7 +10,7 @@
 *** Modules
 
     Bunch of python code. Seems like some menus and tools are written in python.
-    Olso it's quite interesting that mocking and testing code deployed with the game.
+    Also it's quite interesting that mocking and testing code deployed with the game.
     Still need to hardly investigate what's going on there.
 
 *** Python
