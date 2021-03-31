@@ -16,12 +16,11 @@
     Python 2.2 stdlib modules, that probably are used within =Python= directory.
 
     We can inject some nosy python codes to those =.py= files and explore what is
-    available to python interpreter in the game. 
+    available to python interpreter in the game. Python interpreter seems like lives
+    in =/python22.dll=. I hope it's really 2.2 version.
 
 *** Profiles
 
     Game profiles, written in homebrew configuration/scripting language. Seems like in-game (~) console
     accepts those commands too. But it doesn't looks like Turing-complete or something, why just don't use
     Python for this?
-    Python interpreter seems like lives
-    in =/python22.dll=. I hope it's really 2.2 version.
