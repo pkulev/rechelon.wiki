@@ -56,3 +56,4 @@
     - =isTreeCompatible.py= implements comparators for different containers.
     - =mergeTrees.py= implements merging trees.
     - =mktree.py= implements creating tree of directories.
+      [[https://docs.python.org/2/library/os.html#os.makedirs][os.makedirs]] already been there for ages. Maybe that UNC bug thing is the reason for reimplementation.
