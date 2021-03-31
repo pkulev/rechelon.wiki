@@ -10,6 +10,6 @@ Here we are trying to recreate that astonishing experience, which *MADia Enterta
     - Reimplement all mechanics as close to the original as possible
 
 
-So, without further to do... 
+So, without further ado...
 **** Fleet Tango: Alpha 1, cleared to take off!
 
