@@ -31,6 +31,7 @@
 * Internals
 
 ** =/Modules=
+   Python modules in =/Modules= directory seems like all about testing.
 
 *** TODO =/Modules/AT=
     Looks like something for =A=utomated =T=esting. =xml2dict= is probably for parsing XML test reporters output.
