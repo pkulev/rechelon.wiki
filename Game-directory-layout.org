@@ -1,3 +1,5 @@
+* Layout summary
+
 ** Toplevel directories
 
 *** Data
@@ -24,3 +26,33 @@
     Game profiles, written in homebrew configuration/scripting language. Seems like in-game (~) console
     accepts those commands too. But it doesn't looks like Turing-complete or something, why just don't use
     Python for this?
+
+
+* Internals
+
+** =/Modules=
+
+*** TODO =/Modules/AT=
+    Looks like something for =A=utomated =T=esting. =xml2dict= is probably for parsing XML test reporters output.
+
+*** TODO =/Modules/at_suite=
+    Looks like testing suite.
+
+*** TODO =/Modules/Menu15=
+    Set of menus? Select game, profile, EngBay (Engineering bay), Settings (Device controls, etc.
+
+    NOTE! =UDB= is related to game archives, maybe we can easily parse them. =UDB= used everywhere with GameData, GameSet events and locations.
+
+*** TODO =Modules/MenuPreview=
+    Maybe preview data from =/Data/Menu.dat= archive.
+
+*** TODO =Modules/Mock=
+    Thicc mocks?
+
+*** TODO =Modules/utils=
+    Self-explanatory.
+
+    - =__init__.py= contains own implementation of python [[https://docs.python.org/2/library/functions.html?highlight=enumerate#enumerate][enumerate]] function. It appeared only in python 2.3.
+    - =isTreeCompatible.py= implements comparators for different containers.
+    - =mergeTrees.py= implements merging trees.
+    - =mktree.py= implements creating tree of directories.
