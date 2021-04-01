@@ -114,6 +114,29 @@ GameSpyReporter::Initialize succeeded
     #+end_src
 
 *** dedicated.log
-    Dedicated server log. Created by =dedicated.exe=.
+    Dedicated server start log. Created by =dedicated.exe=.
+
 *** DedServerDedicated.log
+    Another dedicated server log, but was created while playing multiplayer maps locally.
+
+    Contents:
+    #+begin_src
+Version: Echelon 1.5 1.10.27 Русский Релиз
+Creating socket manager ... 
+ Loading config "DedServer" ... 
+ MissionName = Deathmatch Arena.gsd.MP-1
+Creating game holder... 
+Checksum cmp: 8C8B48F0, trm: 67FB33C9, tbx: F77605D8, all EBFC8291
+Hosting game on port 28015 ... 
+ Initializing AI dlls:
+  ^DStandart Logic module (C) by MADia,Ltd 16:18:00 Mar 19 2004
+ DLLs : 1 resolved , 1 loaded
+ AIs  : 18 registered
+ Initializing AI data:OK
+ ^DStandard Teamplay v.0.16 12:49:51 Apr  6 2004
+ DLC Error: Couldn`t open file "F:\SteamLibrary\steamapps\common\Echelon Wind Warriors\Data\DedServer.dlc"
+ creating UDP socket on 28015, 00000000:0:
+server: max log size set to 2621440 bytes
+server: max log time set to 240 seconds
+    #+end_src
 *** DedSeverScores.log
