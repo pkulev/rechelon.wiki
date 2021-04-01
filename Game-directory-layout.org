@@ -7,25 +7,31 @@
     Data directory. Contains game archives.
     Looks like all .dat files are similar to each other.
 
+    when-deleted: Throws error "Game can not load product information: =/path/to/Data/WinRes.dat=
+    Probably this is Windows resources for window creation for video player that plays game intro. Player then closes.
+
 *** Modules
 
     Bunch of python code. Seems like some menus and tools are written in python.
     Also it's quite interesting that mocking and testing code deployed with the game.
     Still need to hardly investigate what's going on there.
+    We can inject some nosy python codes to those =.py= files and explore what
+    is available to python interpreter in the game. 
+    when-deleted: Intro video played normally, but game does not run.
 
 *** Python
 
     Python 2.2 stdlib modules, that probably are used within =Python= directory.
 
-    We can inject some nosy python codes to those =.py= files and explore what is
-    available to python interpreter in the game. Python interpreter seems like lives
-    in =/python22.dll=. I hope it's really 2.2 version.
+    Python interpreter seems like lives in =/python22.dll=.
 
 *** Profiles
 
     Game profiles, written in homebrew configuration/scripting language. Seems like in-game (~) console
     accepts those commands too. But it doesn't looks like Turing-complete or something, why just don't use
     Python for this?
+
+    when-deleted: Cursor loads but black window instead of working menu.
 
 
 * Internals
