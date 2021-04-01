@@ -34,7 +34,6 @@
     when-deleted: Cursor loads but black window instead of working menu.
     when-empty: All works normally, no profiles listed and you can create a new one.
 
-
 * Internals
 
 ** =/Modules=
@@ -65,3 +64,56 @@
     - =mergeTrees.py= implements merging trees.
     - =mktree.py= implements creating tree of directories.
       [[https://docs.python.org/2/library/os.html#os.makedirs][os.makedirs]] already been there for ages. Maybe that UNC bug thing is the reason for reimplementation.
+
+
+** Top-level files
+
+*** TODO AiCompiler.dll
+    Game set editor (msed) have simple script editor for AI. Probably this is AI script compiler
+    (maybe to some .dat files?)
+    when-deleted: Game works normally. Msed doesn't start.
+
+*** Clip.dll
+    Probably runs player for intro and briefing videos.
+
+    when-deleted: Game at start raises error "Clip.dll not found."
+
+*** TODO Controls.dll
+    Something about controls.
+
+    when-deleted: Game at start raises error "Clip.dll not found."
+
+*** dedicated.exe
+    Dedicated server.
+
+    Contents:
+    #+begin_src
+Loading data:
+ Loading UnitDataTable datas...OK
+ Loading animation packages datas...OK
+ Loading dust datas...OK
+ Loading road datas...OK
+ Loading explosion datas...OK
+ Loading debris datas...OK
+ Loading turret datas...OK
+ Loading weapon datas...OK
+ Loading radar datas...OK
+ Loading static object datas...OK
+ Loading vehicle datas...OK
+ Loading craft datas...OK
+ Loading carrier datas...OK
+ Linking explosion datas...OK
+ Linking debris datas...OK
+ Linking subobj datas...OK
+ Linking object datas...OK
+Loading data success !
+Game protool E668CDE9
+Loading DLL "StdLogic.ai":OK
+GameSpyReporter::create(lan=true)
+GameSpyReporter::Initialize succeeded
+    #+end_src
+
+*** dedicated.log
+    Dedicated server log. Created by =dedicated.exe=.
+*** DedServerDedicated.log
+*** DedSeverScores.log
