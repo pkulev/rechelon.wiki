@@ -86,6 +86,8 @@
 *** dedicated.exe
     Dedicated server.
 
+    Contains typo 'Protool' -> 'Protocol'
+
     Contents:
     #+begin_src
 Loading data:
@@ -117,7 +119,7 @@ GameSpyReporter::Initialize succeeded
     Dedicated server start log. Created by =dedicated.exe=.
 
 *** DedServerDedicated.log
-    Another dedicated server log, but was created while playing multiplayer maps locally.
+    Another dedicated server log.
 
     Contents:
     #+begin_src
@@ -139,4 +141,106 @@ Hosting game on port 28015 ...
 server: max log size set to 2621440 bytes
 server: max log time set to 240 seconds
     #+end_src
+
 *** DedSeverScores.log
+    Dedicated server score log.
+
+    Contains:
+    #+begin_src
+InitGame : \scorelimit\10\timelimit\20\confirm\0\reward\0
+GameInfo : \Repair\1
+GameInfo : \Capture\0
+GameInfo : \Defend\2
+ClientConnect : 0 \name\Server
+ClientInfo : 0 \name\Server\admin\1
+ClientInfo : 0 team\FFA
+ClientConnect : 1 \name\[MADia]Goblin
+ClientConnect : 2 \name\[MADia]Andrew
+ClientConnect : 3 \name\[MADia]PPK
+ClientConnect : 4 \name\[MADia]Crusher
+Kill : 4 2 158534127: [MADia]Crusher -> [MADia]Andrew
+ClientDisconnect : 0
+ClientDisconnect : 4
+ClientDisconnect : 3
+ClientDisconnect : 2
+ClientDisconnect : 1
+ShutdownGame : 
+------------------------------------------------------------
+    #+end_src
+
+*** TODO DFilter.dll
+    No idea what it is.
+
+    when-deleted: Game runtime not affected. Msed works. Options.exe works.
+
+*** TODO DxEnum.dll
+    I suppose it's DirectX something enumeration.
+
+    when-deleted: Game runtime not affected. Msed works.
+    Options.exe failed to start with error about absent 3D accelerator.
+
+*** EInput.dll
+
+*** Environment.dll
+
+*** Feature.dll
+
+*** Game.exe
+    6Kb game executable. Runs player with intro video, then player closes and game window spawns.
+
+    Strings says:
+    #+begin_src
+most@hpc:/mnt/f/SteamLibrary/steamapps/common/Echelon Wind Warriors$ strings Game.exe
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data1
+.rsrc
+PRQQQQQQQh|0@
+Sh`0@
+hp0@
+CreateProcessA
+CloseHandle
+TerminateProcess
+GetCurrentProcess
+LoadLibraryA
+GetProcAddress
+FreeLibrary
+KERNEL32.dll
+CoUninitialize
+CoInitialize
+ole32.dll
+MessageBoxA
+wsprintfA
+USER32.dll
+ShowMenu
+Menu.dll
+GetPI
+Product.dll
+player.dll
+PlayerCode
+Options.exe
+Product "%s" is not installed!
+Please, reinstall.
+Error
+QQQQQ
+IIIQ``
+YQII
+IIQ`
+YI`QQ
+YQYIIQQ
+QIQQQQQ
+QQ`Q
+I`IQ
+QQQII
+I`QI
+`QQQY``
+QIII`YQY
+QQQY
+IIQQ
+QQ`Q
+QIIY
+YIIQI
+QIIIQ
+   #+end_src
