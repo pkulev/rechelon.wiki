@@ -1,1 +1,1 @@
-Game options.
+Game options. Has no arguments.
