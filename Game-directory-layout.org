@@ -174,11 +174,38 @@ ShutdownGame :
     when-deleted: Game runtime not affected. Msed works. Options.exe works.
 
 *** TODO DxEnum.dll
-    I suppose it's DirectX something enumeration.
+    DirectX (DirectDraw) driver/device enumeration.
 
     when-deleted: Game runtime not affected. Msed works.
     Options.exe failed to start with error about absent 3D accelerator.
 
+    Contents:
+    Strings command reveals [[https://docs.microsoft.com/en-us/windows/win32/api/ddraw/nf-ddraw-directdrawenumerateexa][DirectDrawEnumerateExA]] and [[https://docs.microsoft.com/en-us/windows/win32/api/ddraw/nf-ddraw-directdrawenumerateexa][DirectDrawCreateEx]] DirectDraw functions,
+    and =Enumerating DDraw drivers= string.
+    #+begin_src
+most@hpc:/mnt/f/SteamLibrary/steamapps/common/Echelon Wind Warriors$ strings DxEnum.dll
+...
+HeapAlloc
+HeapFree
+HeapDestroy
+HeapCreate
+KERNEL32.dll
+DirectDrawEnumerateExA
+DirectDrawCreateEx
+DDRAW.dll
+DSOUND.dll
+?GetLog@@YGAAUILog@@XZ
+MadTools.dll
+DxEnum.dll
+CreateVideoInfo
+GetSoundInfo
+Enumerating DDraw drivers.
+ Found added driver : %s.
+ Found new driver : %s
+ and created DriverInfo
+ and NOT created DriverInfo!!!
+...
+    #+end_src
 *** EInput.dll
 
 *** Environment.dll
