@@ -306,3 +306,115 @@ Loading DLL "StdLogic.ai":OK
 
 *** GameLauncher.bat
     Awful launching thing created by Buka. Doesn't work out of box.
+
+    TODO: fix errors.
+
+*** GameSet.dll
+
+*** GameSpySupport.dll
+
+*** gdiplus.dll
+
+*** GSEdit.dll
+
+*** GSView.dll
+
+*** HashTools.dll
+
+*** License.txt
+    Game license. Says nothing about prohibiting modification or parts reimplementation, fortunately for me.
+
+*** MadCommands.dll
+
+*** MadSockets2.dll
+
+*** MadTools.dll
+
+*** MControls.log
+    Empty log file.
+
+*** MDlg.dll
+    M - for Menu or MADia, Dlg - for dialog?
+
+*** Menu.dll
+
+*** menu.log
+    - Main menu log? 
+    - Who creates it?
+    - What is that "Checksum cmp"?
+    - visual config must include weather settings (dawn3).
+
+    It says "DirectX 7 Nov 22 2002".
+
+
+    Contents:
+    #+begin_src
+Renderer: DirectX 7 18:34:41 Nov 22 2002
+Video : Display 1920x1440x32
+Sound engine: DirectSound 19:13:11 Oct 29 2002
+Sound format: 44100 Hz, 16-bit Stereo
+Checksum cmp: 0487A75E, trm: 67FB33C9, tbx: F77605D8, all 63F8E0FF
+Loading visual config "dawn3"
+Loading scene:OK
+Initializing AI dlls:
+ ^DStandart Logic module (C) by MADia,Ltd 16:18:00 Mar 19 2004
+DLLs : 1 resolved , 1 loaded
+AIs  : 18 registered
+Initializing AI data:OK
+^DInstant Action v.0.16 17:55:40 Jan 29 2004
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+FlightTime=00:10:15.876
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+DLC Error: invalid command: '+cl_attack'
+DLC Error: skipping: "+cl_attack;"
+    #+end_src
+
+*** MenuWin.dll
+
+*** MInstall.dll
+
+*** msed.exe
+    Mission editor. Says also "Game set editor".
+    Uses AiCompiler.dll, GSEdit and GSview dlls.
+
+*** msed.log
+    Mission editor log.
+
+    Contents:
+    #+begin_src
+Loading data:
+ Loading UnitDataTable datas...OK
+ Loading animation packages datas...OK
+ Loading dust datas...OK
+ Loading road datas...OK
+ Loading explosion datas...OK
+ Loading debris datas...OK
+ Loading turret datas...OK
+ Loading weapon datas...OK
+ Loading radar datas...OK
+ Loading static object datas...OK
+ Loading vehicle datas...OK
+ Loading craft datas...OK
+ Loading carrier datas...OK
+ Linking explosion datas...OK
+ Linking debris datas...OK
+ Linking subobj datas...OK
+ Linking object datas...OK
+Loading data success !
+    #+end_src
