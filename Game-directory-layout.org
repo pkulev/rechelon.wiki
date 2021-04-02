@@ -249,3 +249,57 @@ Please, reinstall.
 Error
 ...
    #+end_src
+
+*** Game.log
+    Game log file. Created by [[Game.exe][Game.exe]].
+
+    Contains typo 'Protool' -> 'Protocol', like dedicated.log.
+    By log we can conclude that game has separate archives:
+    - UnitDataTable
+    - animation packages
+    - dust
+    - road
+    - explosion
+    - debris
+    - turret
+    - weapon
+    - radar
+    - static
+    - vehicle
+    - craft
+    - carrier
+
+    Some 'linking' happens for following archives:
+    - explosion
+    - debris
+    - subobjs
+    - object
+
+    Also loads StdLogic.ai DLL. Maybe we can compile our own logic library?
+
+    Contents:
+    #+begin_src
+Loading data:
+ Loading UnitDataTable datas...OK
+ Loading animation packages datas...OK
+ Loading dust datas...OK
+ Loading road datas...OK
+ Loading explosion datas...OK
+ Loading debris datas...OK
+ Loading turret datas...OK
+ Loading weapon datas...OK
+ Loading radar datas...OK
+ Loading static object datas...OK
+ Loading vehicle datas...OK
+ Loading craft datas...OK
+ Loading carrier datas...OK
+ Linking explosion datas...OK
+ Linking debris datas...OK
+ Linking subobj datas...OK
+ Linking object datas...OK
+Loading data success !
+Add joystick: lessGamepad , XY:yes, POV:yes, THR:yes2, RUD:yes
+
+Game protool E668CDE9
+Loading DLL "StdLogic.ai":OK
+    #+end_src
