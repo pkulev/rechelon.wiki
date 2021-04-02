@@ -214,7 +214,7 @@ Enumerating DDraw drivers.
 
 *** Feature.dll
 
-*** Game.exe
+*** [[Game.exe][Game.exe]]
     6Kb game executable. Runs player with intro video, then player closes and game window spawns.
 
     Strings says:
