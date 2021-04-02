@@ -1,0 +1,17 @@
+Game data directory.
+
+Contains:
+- Graphics directory
+- Movies directory
+- Scenes directory
+
+- =.dat= archives
+- =.cfg= configuration files
+- =.dlc= (abbrev?) files
+- =.epp= (abbrev?) files
+- =.dsc= ?? files
+- =.gsd= (Game Set (DATA??)) files
+- =.gsl= (Game Set Location) files
+- =.sfx= (Sound Effects) files / archives
+- =Menu.wav= - Main menu music
+- =MOTD.txt= (Message Of The Day) greeting message for multiplayer game / maps?
