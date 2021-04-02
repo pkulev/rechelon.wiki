@@ -303,3 +303,6 @@ Add joystick: lessGamepad , XY:yes, POV:yes, THR:yes2, RUD:yes
 Game protool E668CDE9
 Loading DLL "StdLogic.ai":OK
     #+end_src
+
+*** GameLauncher.bat
+    Awful launching thing created by Buka. Doesn't work out of box.
