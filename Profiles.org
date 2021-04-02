@@ -1,0 +1,32 @@
+Path: =/Profiles=.
+
+Game profiles directory. 
+
+Contains: 
+- plain text =.dlc= (abbrev?) files
+- binary =.epp= (abbrev?) files
+
+- Must exist on [[Game.exe]] start. 
+- May be empty.
+
+New game profiles can be created via main menu.
+
+** Details
+
+=.dlc= files can be empty.
+
+*** common.dlc
+
+*** =Common_arctic_day.dlc=
+
+*** =Common_arctic_night.dlc=
+
+*** =Common_normal_day.dlc=
+
+*** =Common_normal_night.dlc=
+
+*** =%playername%.dlc=
+
+*** =%playername%.epp=
+
+*** =%playername%_normal_day.dlc=
