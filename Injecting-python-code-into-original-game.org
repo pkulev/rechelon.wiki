@@ -6,7 +6,7 @@ Python stdlib placed in =Python/Dlls= and =Python/Lib= directories and is limite
 
 ** Extend stdlib
 
-   - Download [[https://www.python.org/downloads/release/python-220/][Python 2.2]] from official site (for example into =C:\python22=
+   - Download [[https://www.python.org/downloads/release/python-220/][Python 2.2]] from official site (for example into =C:\python22=)
    - Copy contents of =C:\python22\DLLs= and =C:\python22\Lib= into game's Python library.
 
 ** Inject code
