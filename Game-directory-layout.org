@@ -418,3 +418,155 @@ Loading data:
  Linking object datas...OK
 Loading data success !
     #+end_src
+
+*** msvcp60.dll
+    MS visual C++ 6.0? Corelates with date of production.
+
+*** msvcp60d.dll
+
+*** msvcrt.dll
+    MS Visual C++ 6.0 runtime?
+
+*** msvcrtd.dll
+
+*** [[Options.exe][Options.exe]]
+
+*** Options.log
+    Contents:
+    #+begin_src
+Enumerating DDraw drivers.
+ Found new driver : display 
+ and created DriverInfo 
+ Found new driver : \\.\DISPLAY9 
+ and created DriverInfo 
+Avaliable drivers :
+    Первичный видеодрайвер; 
+    NVIDIA GeForce GTX 1070 Ti; 
+Avaliable devices :
+    Microsoft Direct3D RGB Software Emulation; 
+    Microsoft Direct3D Hardware acceleration through Direct3D HAL; 
+    Microsoft Direct3D Hardware Transform and Lighting acceleration capable device; 
+Avaliable Modes : 
+  FullScreen : 
+    32 bpp; 
+  Windowed : yes. 
+Avaliable Resolutions : 
+   640x480; 
+   800x600; 
+   1024x768; 
+   1152x864; 
+   1280x960; 
+   1600x1200; 
+   1920x1440; 
+Avaliable RefreshRate : 
+   59x Hz; 
+   60x Hz; 
+    #+end_src
+
+*** Player.dll
+
+*** Preview.dll
+
+*** Product.dll
+
+*** PyMenu.dll
+
+*** python22.dll
+
+*** Readme_back.jpg
+*** Readme_header.jpg
+
+*** Renderer.dll
+
+*** Scores.log
+    Contents:
+    #+begin_src
+InitGame : \scorelimit\0\timelimit\30\confirm\0\reward\0
+GameInfo : \Repair\0
+GameInfo : \Capture\0
+GameInfo : \Defend\0
+ClientConnect : 0 \name\docker
+ClientConnect : 1 \name\[MADia]Crusher
+ClientConnect : 2 \name\[MADia]Dragon
+ClientConnect : 3 \name\[MADia]DeZdEmOnA
+Kill : 2 1 764572928: [MADia]Dragon -> [MADia]Crusher
+Kill : 0 3 -651840206: docker -> [MADia]DeZdEmOnA
+Kill : 2 3 764572928: [MADia]Dragon -> [MADia]DeZdEmOnA
+Kill : 1 0 158534127: [MADia]Crusher -> docker
+Assist : 3 0: [MADia]DeZdEmOnA -> docker
+Kill : 1 2 764572928: [MADia]Crusher -> [MADia]Dragon
+Assist : 3 2: [MADia]DeZdEmOnA -> [MADia]Dragon
+Kill : 0 3 -651840206: docker -> [MADia]DeZdEmOnA
+Kill : 3 0 764572928: [MADia]DeZdEmOnA -> docker
+Kill : 0 2 -651840206: docker -> [MADia]Dragon
+Kill : 0 1 -651840206: docker -> [MADia]Crusher
+Assist : 2 1: [MADia]Dragon -> [MADia]Crusher
+Kill : 0 3 -651840206: docker -> [MADia]DeZdEmOnA
+Kill : 1 0 158534127: [MADia]Crusher -> docker
+Assist : 3 0: [MADia]DeZdEmOnA -> docker
+Kill : 1 2 764572928: [MADia]Crusher -> [MADia]Dragon
+Kill : 1 3 963396899: [MADia]Crusher -> [MADia]DeZdEmOnA
+Assist : 0 3: docker -> [MADia]DeZdEmOnA
+Kill : 0 1 963396899: docker -> [MADia]Crusher
+Assist : 2 1: [MADia]Dragon -> [MADia]Crusher
+Kill : 3 0 764572928: [MADia]DeZdEmOnA -> docker
+Assist : 1 0: [MADia]Crusher -> docker
+Kill : 3 2 764572928: [MADia]DeZdEmOnA -> [MADia]Dragon
+Kill : 0 3 963396899: docker -> [MADia]DeZdEmOnA
+Assist : 2 3: [MADia]Dragon -> [MADia]DeZdEmOnA
+Kill : 0 1 -1198423186: docker -> [MADia]Crusher
+Kill : 0 3 -1198423186: docker -> [MADia]DeZdEmOnA
+Kill : 2 0 764572928: [MADia]Dragon -> docker
+Assist : 3 0: [MADia]DeZdEmOnA -> docker
+Kill : 0 2 963396899: docker -> [MADia]Dragon
+Kill : 0 3 -1198423186: docker -> [MADia]DeZdEmOnA
+Kill : 0 2 -1198423186: docker -> [MADia]Dragon
+Kill : 0 1 -1198423186: docker -> [MADia]Crusher
+Row : 0 4: docker
+Kill : 0 3 -1198423186: docker -> [MADia]DeZdEmOnA
+Row : 0 5: docker
+Assist : 2 3: [MADia]Dragon -> [MADia]DeZdEmOnA
+Kill : 1 2 963396899: [MADia]Crusher -> [MADia]Dragon
+Kill : 0 2 -1198423186: docker -> [MADia]Dragon
+Row : 0 6: docker
+Kill : 3 0 764572928: [MADia]DeZdEmOnA -> docker
+Assist : 2 0: [MADia]Dragon -> docker
+Kill : 3 1 764572928: [MADia]DeZdEmOnA -> [MADia]Crusher
+Kill : 3 2 764572928: [MADia]DeZdEmOnA -> [MADia]Dragon
+ClientDisconnect : 0
+ClientDisconnect : 3
+ClientDisconnect : 2
+ClientDisconnect : 1
+ShutdownGame : 
+    #+end_src
+
+*** Sound.dll
+
+*** sound.log
+    Contents:
+    #+begin_src
+Avrg CreateBuffer clockticks = 354641
+Avrg duplicate clockticks = 145611
+Avrg FillBuffer clockticks = 370531
+    #+end_src
+
+*** StdLogic.ai
+     From logs: =^DStandart Logic module (C) by MADia,Ltd 16:18:00 Mar 19 2004=
+
+*** StdTools.dll
+
+*** steam_appid.txt
+
+*** StormData.dll
+
+*** StormGame.dll
+
+*** Terrain.dll
+
+*** TextureData.dll
+
+*** Textures.dll
+
+*** UniVars.dll
+
+*** Video.dll
