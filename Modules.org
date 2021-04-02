@@ -1,0 +1,5 @@
+Python 2.2 modules directory.
+
+Contains tools for game testing (why this is deployed with game?).
+Main menu scripted with python?
+Seems like we can use this code to find out =.dat=, =.sfx=, =.gsd= and =.gsl= archives structure.
