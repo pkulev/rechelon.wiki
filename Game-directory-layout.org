@@ -175,6 +175,7 @@ ShutdownGame :
 
 *** TODO DxEnum.dll
     DirectX (DirectDraw) driver/device enumeration.
+    Used by [[Options.exe][Options.exe]] for filling contents of drivers dropdown lists.
 
     when-deleted: Game runtime not affected. Msed works.
     Options.exe failed to start with error about absent 3D accelerator.
@@ -182,6 +183,7 @@ ShutdownGame :
     Contents:
     Strings command reveals [[https://docs.microsoft.com/en-us/windows/win32/api/ddraw/nf-ddraw-directdrawenumerateexa][DirectDrawEnumerateExA]] and [[https://docs.microsoft.com/en-us/windows/win32/api/ddraw/nf-ddraw-directdrawenumerateexa][DirectDrawCreateEx]] DirectDraw functions,
     and =Enumerating DDraw drivers= string.
+    =ExA= means ANSI, =ExW= means Unicode.
     #+begin_src
 most@hpc:/mnt/f/SteamLibrary/steamapps/common/Echelon Wind Warriors$ strings DxEnum.dll
 ...
@@ -220,13 +222,7 @@ Enumerating DDraw drivers.
 most@hpc:/mnt/f/SteamLibrary/steamapps/common/Echelon Wind Warriors$ strings Game.exe
 !This program cannot be run in DOS mode.
 Rich
-.text
-`.rdata
-@.data1
-.rsrc
-PRQQQQQQQh|0@
-Sh`0@
-hp0@
+...
 CreateProcessA
 CloseHandle
 TerminateProcess
@@ -251,23 +247,5 @@ Options.exe
 Product "%s" is not installed!
 Please, reinstall.
 Error
-QQQQQ
-IIIQ``
-YQII
-IIQ`
-YI`QQ
-YQYIIQQ
-QIQQQQQ
-QQ`Q
-I`IQ
-QQQII
-I`QI
-`QQQY``
-QIII`YQY
-QQQY
-IIQQ
-QQ`Q
-QIIY
-YIIQI
-QIIIQ
+...
    #+end_src
