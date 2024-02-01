@@ -16,7 +16,8 @@
     Also it's quite interesting that mocking and testing code deployed with the game.
     Still need to hardly investigate what's going on there.
     We can inject some nosy python codes to those =.py= files and explore what
-    is available to python interpreter in the game. 
+    is available to python interpreter in the game.
+
     when-deleted: Intro video played normally, but game does not run.
 
 *** Python
