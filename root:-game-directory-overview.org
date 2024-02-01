@@ -33,6 +33,7 @@
     Python for this?
 
     when-deleted: Cursor loads but black window instead of working menu.
+
     when-empty: All works normally, no profiles listed and you can create a new one.
 
 * Internals
